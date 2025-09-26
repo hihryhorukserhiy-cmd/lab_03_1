@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\\u0444\u0456\u0437\u043C\u0430\u0442\\\u0410\u041F\\Student\\PR3\\Lab_03_1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{39A77435-F141-4740-AAC2-F697DFCD3006}|Lab_03_1\\Lab_03_1.vcxproj|C:\\Users\\user\\Desktop\\\u0444\u0456\u0437\u043C\u0430\u0442\\\u0410\u041F\\Student\\PR3\\Lab_03_1\\Lab_03_1\\Lab_03_1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{39A77435-F141-4740-AAC2-F697DFCD3006}|Lab_03_1\\Lab_03_1.vcxproj|solutionrelative:Lab_03_1\\Lab_03_1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{58ACB048-11DB-484A-A8C3-50B7B32174B5}|lab_03_1\\lab_03_1.vcxproj|C:\\Users\\user\\Desktop\\\u0444\u0456\u0437\u043C\u0430\u0442\\\u0410\u041F\\Student\\PR3\\Lab_03_1\\lab_03_1\\lab_03_1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{58ACB048-11DB-484A-A8C3-50B7B32174B5}|lab_03_1\\lab_03_1.vcxproj|solutionrelative:lab_03_1\\lab_03_1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -19,14 +19,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Lab_03_1.cpp",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u0444\u0456\u0437\u043C\u0430\u0442\\\u0410\u041F\\Student\\PR3\\Lab_03_1\\Lab_03_1\\Lab_03_1.cpp",
-              "RelativeDocumentMoniker": "Lab_03_1\\Lab_03_1.cpp",
-              "ToolTip": "C:\\Users\\user\\Desktop\\\u0444\u0456\u0437\u043C\u0430\u0442\\\u0410\u041F\\Student\\PR3\\Lab_03_1\\Lab_03_1\\Lab_03_1.cpp",
-              "RelativeToolTip": "Lab_03_1\\Lab_03_1.cpp",
-              "ViewState": "AgIAABAAAAAAAAAAAAAewBsAAAAIAAAAAAAAAA==",
+              "Title": "lab_03_1.cpp",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u0444\u0456\u0437\u043C\u0430\u0442\\\u0410\u041F\\Student\\PR3\\Lab_03_1\\lab_03_1\\lab_03_1.cpp",
+              "RelativeDocumentMoniker": "lab_03_1\\lab_03_1.cpp",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\u0444\u0456\u0437\u043C\u0430\u0442\\\u0410\u041F\\Student\\PR3\\Lab_03_1\\lab_03_1\\lab_03_1.cpp",
+              "RelativeToolTip": "lab_03_1\\lab_03_1.cpp",
+              "ViewState": "AgIAACQAAAAAAAAAAAAuwDUAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-09-25T21:48:00.028Z",
+              "WhenOpened": "2025-09-26T10:54:10.892Z",
               "EditorCaption": ""
             }
           ]
